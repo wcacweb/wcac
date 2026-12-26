@@ -1,24 +1,180 @@
 ﻿<!DOCTYPE html>
-<html>
+<html lang="zh-Hant">
 
 <head>
-    <title>Welcome to WCAC</title>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans' rel='stylesheet' type='text/css'>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Welcome to WCAC - 溫莎華人宣道會</title>
+
+    <!-- 字体与样式（已去重，统一保留一套版本） -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
-    <link href="CSS/font-awesome.min.css" rel="stylesheet" />
-    <link href="CSS/bootstrap.min.css" rel="stylesheet" />
-    <link href="CSS/jquery.fs.wallpaper.css" rel="stylesheet" />
-    <link href="CSS/animate.css" rel="stylesheet" />
-    <link href="CSS/mainstyle.css" rel="stylesheet" />
-    <link href="CSS/font-awesome.min.css" rel="stylesheet" />
-    <link href="CSS/bootstrap.min.css" rel="stylesheet" />
-    <link href="CSS/jquery.fs.wallpaper.css" rel="stylesheet" />
+    <link href="CSS/jquery.fs.wallpaper.css" rel="stylesheet">
+    <link href="CSS/animate.css" rel="stylesheet">
+    <link href="CSS/mainstyle.css" rel="stylesheet">
 
-    <script src="JS/jquery-1.9.1.min.js"></script>
-    <script src="JS/bootstrap.min.js"></script>
+    <style>
+        .action-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+            padding: 0 15px;
+        }
+
+        .sermon-section {
+            margin: 30px 0 40px;
+        }
+
+        .sermon-block {
+            margin-bottom: 45px;
+        }
+
+        .sermon-link {
+            display: inline-block;
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+
+        .text-banner-inner {
+            padding-left: 5%;
+            width: 90%;
+        }
+
+        @media (max-width: 767px) {
+            .action-bar {
+                justify-content: center;
+            }
+
+            .sermon-link {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 顶部导航栏 -->
+    <nav class="topnav" id="myTopnav" aria-label="Main navigation">
+        <a href="index.html" class="logo">
+            <img src="images/CBC_logo.jpg" alt="WCAC Home" style="width:100px">
+        </a>
+        <a href="MANDARIN/M_Home.html">國語</a>
+        <a href="CANTONESE/C_Home.html">粵語</a>
+        <a href="MANDARIN/Campus.html">校園事工</a>
+        <a href="ENGLISH/E_Home.html">English</a>
+        <a href="Calendar.html">Calendar</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html"><i class="fa fa-fw fa-envelope"></i> Contact</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()" aria-label="Toggle menu">
+            <i class="fa fa-bars"></i>
+        </a>
+    </nav>
+
+    <hr>
+
+    <!-- 快捷操作按钮 -->
+    <div class="container-fluid action-bar">
+        <a target="_blank" rel="noopener noreferrer"
+           href="https://www.wcac.ca/PDF_files/Guidelines%20and%20Instructions%20for%20eTransfer%20w%20translation.pdf"
+           class="btn btn-primary">
+            奉獻說明
+        </a>
+        <a target="_blank" rel="noopener noreferrer"
+           href="https://www.cmacan.org/give/"
+           class="btn btn-primary">
+            Global Advance Fund/環球宣教基金
+        </a>
+    </div>
+
+    <main class="container-fluid sermon-section">
+        <!-- 主日讲道 -->
+        <h1 style="text-align: center; margin-bottom: 30px;">主日講道 / Sermon</h1>
+
+        <div class="container-fluid">
+            <div class="sermon-block">
+                <a class="sermon-link" href="https://www.youtube.com/live/xKzzq8dB_Gg?si=_NugB-vtHrOSuQa0" target="_blank" rel="noopener noreferrer">
+                    國語堂主日講道連結 9:30AM
+                </a>
+                <div class="embed-responsive embed-responsive-16by9">
+                    <iframe class="embed-responsive-item"
+                            src="https://www.youtube.com/embed/xKzzq8dB_Gg?si=_NugB-vtHrOSuQa0"
+                            title="國語堂主日講道"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+
+            sadf<div class="sermon-block">
+                <a class="sermon-link" href="CANTONESE/C_Service.html">粵語講道連結 11:00AM</a>
+                <div>
+                <a href="CANTONESE/C_Service.html">
+                <img src="images/Cantonese Service Link.png"
+                     alt="Cantonese service link"
+                    class="responsive"
+                    style="width: 100%; height: auto; display: block;"
+                    loading="lazy">
+                 </a>
+                 </div>
+            </div>
+        
+
+        <!-- 欢迎横幅 -->
+        <section class="row text-banner">
+            <div class="text-banner-inner">
+                <h1>Welcome to WCAC</h1>
+                <h4>Windsor Chinese Alliance Church</h4>
+                <h3>溫莎華人宣道會</h3>
+            </div>
+        </section>
+
+        <section class="row">
+            <div class="fill-screen fixed-attachment" style="background-image: url('images/home2_img.jpg')"></div>
+        </section>
+
+        <!-- 教会主题 -->
+        <section class="row text-banner">
+            <div class="text-banner-inner">
+                <h2>2026 Church Theme</h2>
+                <h2>教會主題</h2>
+
+                <h3>
+                    哦，神啊，我們全心全意地渴慕祢<br>
+                    求祢改變我們，使我們成為<br>
+                    以基督為中心<br>
+                    被聖靈賦能<br>
+                    以使命為導向的人<br>
+                    在各處倍增門徒<br>
+                    阿們
+                </h3>
+
+                <h3>
+                    Oh God, with all our hearts we long for You.<br>
+                    Come, transform us to be Christ-centred, Spirit-empowered,<br>
+                    mission-focused people, multiplying disciples everywhere.
+                </h3>
+            </div>
+        </section>
+
+        <section class="row">
+            <div class="fill-screen fixed-attachment" style="background-image: url('images/Fellow_Jesus_steps.jpg')"></div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="container-fluid">
+        <p>
+            Copyright &copy; <span id="year"></span>
+            Windsor Chinese Alliance Church. All Rights Reserved. The Christian &amp; Missionary Alliance in Canada
+        </p>
+    </footer>
+
+    <!-- 脚本统一放在底部，不阻塞首屏渲染 -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     <script src="JS/classie.js"></script>
     <script src="JS/cbpAnimatedHeader.js"></script>
     <script src="JS/jquery.easing.1.3.js"></script>
@@ -26,234 +182,11 @@
     <script src="JS/wow.min.js"></script>
     <script src="JS/scrolling.js"></script>
     <script src="JS/homeScript.js"></script>
-
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta content="text/html; charset=iso-8859-2" http-equiv="Content-Type">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-
-
-    <style>
-        .mySlides {
-            display: none;
-        }
-    </style>
-
-
-
-</head>
-
-<body>
-
-    <!--Nav Bar start here -->
-
-    <div class="topnav" id="myTopnav">
-        <a href="index.html" class="logo"> <img src="images/CBC_logo.jpg" alt="home" style="width:100px"> </a>
-        <a href="MANDARIN/M_Home.html"> 國語 </a>
-        <a href="CANTONESE/C_Home.html">粵語 </a>
-        <a href="MANDARIN/Campus.html"> 校園事工 </a>
-        <a href="ENGLISH/E_Home.html"> English </a>
-        <a href="Calendar.html">Calendar</a>
-        <a href="About.html">About</a>
-        <a href="Contact.html"><i class="fa fa-fw fa-envelope"></i>Contact</a>
-        <!-- 
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeje4Vr4I0bJ2YEwyymDBj6AKW4eZHm273DChRYFBohi6QADQ/viewform?usp=dialog" 
-            target="_blank">
-            VBS Registration
-        </a>
-         -->
-
-
-        <!--
-        <a style="color:navy" href="https://docs.google.com/forms/d/e/1FAIpQLScNE8e1-fo_EiQW5Mv5Uww6HFUuxkunUG7fixN3KkF575bKUw/viewform"><i class="fa fa-fw fa-cloud-download"></i>VBS child registration form</a>
-        -->
-        <!--<a href="Hire.html">聘牧</a>-->
-        <!--<a href="COVID19.html" style="color:red; font-size: 20px;">COVID-19 UPDATE / 防疫專區</a>
-        <a href="https://www.eventbrite.ca/e/wcac-english-sunday-service-tickets-161708734177" target="_blank"><img
-                src="images/English Sign up.png" width="150" height="90" border="0" alt="Sign Up!"></a> -->
-        <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fa fa-bars"></i></a>
-    </div>
-    <!-- <div>
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <a class="navbar-brand" href="#"> <img src="images/CBC_logo.jpg" alt="home" style="width:100px"> </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item active">
-                        <a class="nav-link" href="MANDARIN/M_Home.html"> 國語 <span class="sr-only">(current)</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="CANTONESE/C_Home.html">粵語</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="ENGLISH/E_Home.html">English</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="Calendar.html">Calendar</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="Calendar.html">Calendar</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="Calendar.html">Calendar</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="Calendar.html">Calendar</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.signupgenius.com/go/10C0D4FAFAB2EA0FBC43-wcac1" target="_blank"><img src="images/Mandarin Sing up.png" width="150" height="90" border="0" alt="Sign Up!"></a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.signupgenius.com/go/10C0D4FAFAB2EA0FBC43-wcac" target="_blank"><img src="images/English Sign up.png" width="150" height="90" border="0" alt="Sign Up!"></a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="https://www.signupgenius.com/go/10C0D4FAFAB2EA0FBC43-wcac2" target="_blank"><img src="images/Cantonese Sign up.png" width="150" height="90" border="0" alt="Sign Up!"></a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </div>
-    -->
-    <hr>
-
-    <div class="container-fluid clearfix">
-    <!--50周年庆-敬拜感恩之夜视频>
-    <a target="_blank" href="https://www.youtube.com/live/9l3Qa1HEo0U" 
-       class="btn btn-lg pull-left" 
-       style="background: linear-gradient(135deg, #fddb92, #d1fdff);
-              border: none;
-              border-radius: 30px;
-              color: #333;
-              font-size: 22px;
-              padding: 15px 35px;
-              font-weight: bold;
-              box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-              transition: transform 0.2s;">
-        🎉 50周年庆-敬拜感恩之夜视频
-    </a>
-    </50周年庆-敬拜感恩之夜视频-->
-
-
-    <a target="_blank" href="https://www.cmacan.org/give/" class="btn btn-primary pull-right" >
-        Global Advance Fund/環球宣教基金
-    </a>
-    <a target="_blank" href="http://www.wcac.ca/PDF_files/Guidelines%20and%20Instructions%20for%20eTransfer%20w%20translation.pdf" class="btn btn-primary pull-right" style="margin-right:10px;">
-        奉獻說明
-    </a>
-    <a target="_blank"
-   href="https://docs.google.com/forms/d/1SeYeiHOfIzcU-hAmkXgnx227aVRJNODE4Y-9cP16kDM/viewform"
-   class="btn btn-warning pull-right"
-   style="margin-right:10px;">
-    Kids Day Camp 2026
-    </a>
-    </div>
-    <!--<marquee width="80%" direction="right" height="50px">
-        <a href="COVID19.html" style="color:red; font-size: 20px;">COVID-19 UPDATE / 防疫專區</a>
-    </marquee>-->
-   
-    <!-- Modal -->
-  <div class="modal fade" id="myModal1" role="dialog" style="z-index: 9999;">
-    <div class="modal-dialog">
-     
-      <!-- Modal content-->
-      <div class="modal-content">
-        <div class="modal-body">
-        <h4></h4> 
-          <small>各位弟兄姐妹平安，長議會持續關注明天（06/29）全教會郊遊的天氣，根據氣象預報，明天Essecx的天氣，80%以上的機率有雷雨（thunderstorm rain), 長議會為顧及全體會友的安全，
-            只好忍痛不捨地作出取消的決定（cancelled this time whole church picnic), 
-            在此向先前努力準備工作的所有同工致謝，願神記念你們的辛勞和擺上，期待教會另行選定合適的時間地點再舉行全教會郊遊。                  
-            謝謝大家！願你們平安！</small>  
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-        </div>
-      </div>
-       
-    </div>
-  </div>
- 
-<!--popup script
-<script>
- $( document ).ready(function(){
-   setTimeout(function(){$('#myModal1').modal('show');}, 1000);
-});
-</script>-->
-    <br />
-    <div class="container-fluid ">
-        <!-- Top icons stare here  -->
-        <h1 style="text-align: center;">主日講道 / Sermon</h1>
-        <br />
-        <div class="-fluicontainerd">
-            <a href="https://www.youtube.com/live/BidAzefIKmo?si=oZE1ZKHMzOQupw6N" style="font-size: 24px;">國語堂主日講道連結 9:30AM</a><br /><br />
-            <div class="embed-responsive embed-responsive-16by9">
-                <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/BidAzefIKmo?si=oZE1ZKHMzOQupw6N" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-            <br /><br /><br />
-            <!--<a href="https://youtube.com/live/cVVrqLalI38?" style="font-size: 24px;">English Sermon 9:30AM </a><br /><br />
-            <a class="embed-responsive-item" href="https://www.youtube.com/embed/cVVrqLalI38"> <img src="images/English Service Link.png" alt="english service link" class="responsive" width="600" height="400"> </a>
-            <br /><br /><br /> -->
-            <a href="CANTONESE/C_Service.html" style="font-size: 24px;">粵語講道連結 11:00AM</a><br /><br />
-            <a class="embed-responsive-item" href="CANTONESE/C_Service.html"> <img
-                    src="images/Cantonese Service Link.png" alt="cantonese service link" class="responsive" width="600"
-                    height="400"> </a>
-        </div>
-   
-        <section class="row text-banner">
-            <div style="padding-left:5%; width:90%">
-                <h1>Welcome to WCAC</h1>
-                <h4>Windsor Chinese Alliance Church</h4>
-                <h3> 溫莎華人宣道會</h3>
-            </div>
-        </section>
-
-        <section class="row">
-            <div class="fill-screen fixed-attachment" style="background-image: url(images/home2_img.jpg)">
-            </div>
-        </section>
-
-<section class="row text-banner">
-    <div style="padding-left:5%; width:90%">
-        <h2>2026 Church Theme</h2>
-        <h2>教會主題</h2>
-
-        <h3>
-            哦，神啊，我們全心全意地渴慕祢<br>
-            求祢改變我們，使我們成為<br>
-
-            以基督為中心<br>
-            被聖靈賦能<br>
-            以使命為導向的人<br>
-
-            在各處倍增門徒<br>
-            阿們
-        </h3>
-
-        <h3>
-            Oh God, with all our hearts we long for You.<br>
-            Come, transform us to be Christ-centred, Spirit-empowered,<br>
-            mission-focused people, multiplying disciples everywhere.
-        </h3>
-    </div>
-</section>
-
-        <section class="row"> 
-            <div class="fill-screen fixed-attachment" style="background-image: url(images/Fellow_Jesus_steps.jpg)">
-            </div>
-        </section>
-    </div>
-
-    <footer class="container-fluid">
-        <p>Copyright &copy;
-            <script type="text/javascript">
-                var year = new Date();
-                year = year.getFullYear();
-                document.write(year);
-            </script>
-            Windsor Chinese Alliance Church. All Rights Reserved.The Christian & Missionary Alliance in Canada
-        </p>
-    </footer>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 
 </body>
 
 </html>
+```[cite: 2]
